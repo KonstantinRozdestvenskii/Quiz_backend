@@ -1,5 +1,5 @@
 const config = {
-    secret: '78d9qw0aps798yfoai7yflvvVD',
+    secret: process.env.JWT_SECRET || '78d9qw0aps798yfoai7yflvvVD',
     rightOptions: {
         1: [2, 6, 11, 16, 20, 25],
         2: [29, 30, 35, 36, 39],
